@@ -7,7 +7,7 @@ import { useEffect, useRef, useState } from "react";
 
 export function Main({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
-  const fullScreen = /^\/(sponsors|playground)\/?/.test(pathname);
+  const fullScreen = /^\/sponsors\/?/.test(pathname);
 
   return (
     <main className={cn("px-6 py-8", !fullScreen && "max-w-[600px] mx-auto")}>
@@ -24,7 +24,6 @@ function Nav() {
         <Image alt="Me" src="/me.jpg" width="40" height="40" className="size-8 rounded-full" />
       </Link>
       <NavLink href="/projects">Projects</NavLink>
-      <NavLink href="/playground">Playground</NavLink>
       <NavLink href="/blog">Blog</NavLink>
       <NavLink href="/sponsors">Sponsors</NavLink>
     </nav>

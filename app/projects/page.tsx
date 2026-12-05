@@ -20,6 +20,12 @@ const projects: (ProjectProps & { tag: string })[] = [
   },
   {
     tag: "project",
+    name: "Vuesho",
+    description: "A docs framework for Vue, on Vite and Nitro.",
+    href: "https://vuesho.dev",
+  },
+  {
+    tag: "project",
     name: "Shark Chat",
     description: "A modern chat app.",
     href: "https://shark-chat.vercel.app",
